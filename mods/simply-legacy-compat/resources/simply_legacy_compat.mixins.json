@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "simplylegacy.compat.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "simplylegacy.compat.CompatMixinPlugin",
+  "client": [
+    "AnimatedCharacterRendererMixin",
+    "BisectModCompatMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

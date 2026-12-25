@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "mr_legacy_netherextended",
+  "version": "3.0.0+26.3",
+  "name": "Legacy Nether: Extended",
+  "description": "Blends the nostalgic console-era Nether with modern features for the ultimate hybrid experience! (Data converted to the Minecraft 26.3 format for Simply Legacy.)",
+  "authors": [
+    "Pigzone00"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/datapack/legacy-nether-extended",
+    "sources": "https://codeberg.org/Nostalgica-Reverie/Legacy-Nether-Extended",
+    "issues": "https://codeberg.org/Nostalgica-Reverie/Legacy-Nether-Extended"
+  },
+  "license": "CC-BY-SA-4.0",
+  "icon": "legacy-nether-extended_pack.png",
+  "environment": "*",
+  "depends": {
+    "fabric-resource-loader-v0": "*",
+    "minecraft": "~26.3"
+  }
+}

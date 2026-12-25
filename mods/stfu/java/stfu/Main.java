@@ -1,7 +1,7 @@
 package stfu;
 
 import com.mojang.blaze3d.audio.Channel;
-import com.mojang.blaze3d.platform.InputConstants.Type;
+import com.mojang.blaze3d.platform.InputConstants;
 import java.util.Map.Entry;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
@@ -20,10 +20,10 @@ import stfu.config.Config;
 
 public class Main implements ModInitializer {
    public static final Minecraft client = Minecraft.getInstance();
-   public static final KeyMapping NARRATOR_KEY = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.stfu.narrator_hotkey", Type.KEYBOARD, -1, Category.MISC));
-   private static final KeyMapping SKIP_MUSIC_KEY = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.stfu.skip_music", Type.KEYBOARD, -1, Category.MISC));
+   public static final KeyMapping NARRATOR_KEY = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.stfu.narrator_hotkey", InputConstants.UNKNOWN.getType(), InputConstants.UNKNOWN.getValue(), Category.MISC));
+   private static final KeyMapping SKIP_MUSIC_KEY = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.stfu.skip_music", InputConstants.UNKNOWN.getType(), InputConstants.UNKNOWN.getValue(), Category.MISC));
    private static final KeyMapping TOGGLE_MUSIC_KEY = KeyMappingHelper.registerKeyMapping(
-      new KeyMapping("key.stfu.toggle_music", Type.KEYBOARD, -1, Category.MISC)
+      new KeyMapping("key.stfu.toggle_music", InputConstants.UNKNOWN.getType(), InputConstants.UNKNOWN.getValue(), Category.MISC)
    );
    public static boolean musicPaused = false;
 

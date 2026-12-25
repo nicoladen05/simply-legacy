@@ -22,7 +22,6 @@ public abstract class RemapNarrator {
       )}
    )
    private int shutNarrator(KeyEvent event, Operation<Integer> original) {
-      int bound = Main.NARRATOR_KEY.key.getValue();
-      return bound != -1 && event.key() == bound ? VANILLA_NARRATOR_SHORTCUT : -2;
+      return !Main.NARRATOR_KEY.isUnbound() && event.key() == Main.NARRATOR_KEY.key.getValue() ? VANILLA_NARRATOR_SHORTCUT : -2;
    }
 }

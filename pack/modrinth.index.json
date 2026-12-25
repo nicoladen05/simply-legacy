@@ -470,21 +470,6 @@
       "fileSize": 663310
     },
     {
-      "path": "mods/legacy-nether-extended-3.0.0.jar",
-      "hashes": {
-        "sha1": "1e5256445dda51d3eeede3555d78941d65c5fbaf",
-        "sha512": "e531a1c00a0fff8cb35ab2058ed590e1274e4235c39a200b7c5c21293043cd0c7177a7255715cf19eb5847829ab71d35d90d1e2535c9a33e168f5dda5d7d0ec1"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/l54rfVmm/versions/43hvftU7/legacy-nether-extended-3.0.0.jar"
-      ],
-      "fileSize": 553053
-    },
-    {
       "path": "mods/Legacy4J-26.3-1.9.1-fabric.jar",
       "hashes": {
         "sha1": "954af4511bf6257c6edab59a81c6fdda8a796e69",

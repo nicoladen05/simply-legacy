@@ -49,7 +49,6 @@
 - [Legacy4J Addons](https://modrinth.com/mod/Y6ctjnsD)
 - [Legacy4J](https://modrinth.com/mod/gHvKJofA)
 - [Lithium](https://modrinth.com/mod/gvQqBUqZ)
-- [Minimega](https://modrinth.com/mod/d4zJxq8p)
 - [ModernRegSyncFix](https://modrinth.com/mod/U2w9BZus)
 - [No Prying Eyes](https://modrinth.com/mod/LoXPgYhm)
 - [Preferred Gamerules](https://modrinth.com/mod/kKib77nY)
