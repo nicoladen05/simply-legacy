@@ -13,6 +13,21 @@ It starts from the pack's 26.3 "Fly" edition and brings back what only the 26.1.
 - **Legacy Nether: Extended** converted to the 26.3 data pack format.
 - **Added back, 26.3 releases or compatible builds:** Bobby, Cubes Without Borders, Fabrishot, BisectHosting menu, Immersive Optimization, Particle Core.
 
+## Install on a Steam Deck
+
+1. Switch to Desktop Mode (Steam button > Power > Switch to Desktop).
+2. Download [Install-Simply-Legacy.desktop](https://github.com/nicoladen05/simply-legacy/releases/latest/download/Install-Simply-Legacy.desktop) and double-click it, or run this in Konsole:
+
+   ```sh
+   curl -fLO https://github.com/nicoladen05/simply-legacy/releases/latest/download/simply-legacy-steamdeck.pyz && python3 simply-legacy-steamdeck.pyz
+   ```
+3. Sign in with your Microsoft account when Prism Launcher opens, then close it.
+4. Go back to Gaming Mode. Simply Legacy is in your library under Non-Steam. If the controls don't respond, choose the "Gamepad" layout in its controller settings.
+
+The installer sets up Prism Launcher, the Steam Deck Edition title and button hints, and a frame rate limit that fits your model (90 on OLED, 60 on LCD).
+Run it again to update: worlds and changed settings are kept.
+To install a pack you built yourself, add `--pack build/Simply-Legacy-<version>.mrpack`.
+
 ## Known gaps
 
 - **Mini games are missing.** They come from Minimega, which is closed source and has no 26.3 release, so it can't be ported or included here.
@@ -33,7 +48,9 @@ Import the `.mrpack` in the Modrinth App, Prism Launcher or another launcher tha
 
 - `pack/`: the Modrinth pack index, configs and resource packs
 - `mods/`: source of the mods that are built here
-- `tools/`: the build script
+- `tools/`: the build script and the Steam Deck installer
+
+To publish a release, run the Release workflow on GitHub or push a `v*` tag.
 
 ## Credits and licenses
 
