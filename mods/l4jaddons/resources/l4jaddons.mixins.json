@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_25",
+  "package": "creepereater.l4jaddons.mixin",
+  "mixins": [
+    "lavaspawnprotection.BucketItemMixin",
+    "oakboat.BoatPassengerMixin",
+    "oakboat.BoatSteeringMixin",
+    "startermap.PrepareSpawnTaskMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

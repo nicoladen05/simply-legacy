@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "legacy_world_sizes",
+  "version": "0.0.1+26.3",
+  "name": "Legacy World Sizes",
+  "description": "This mod adapts the World Sizes from the Legacy Console Edition. Unofficial 26.3 port for Simply Legacy.",
+  "authors": [
+    "Wilyicaro"
+  ],
+  "contributors": [
+    "4J Studios",
+    "Jab125"
+  ],
+  "contact": {
+    "sources": "https://github.com/Wilyicaro/Legacy-World-Sizes"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "wily.legacy_world_sizes.LegacyWorldSizes::init"
+    ],
+    "client": [
+      "wily.legacy_world_sizes.LegacyWorldSizesClient::init"
+    ]
+  },
+  "accessWidener": "legacy_world_sizes.accesswidener",
+  "mixins": [
+    "legacy_world_sizes.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "factory_api": ">=2.2.8",
+    "minecraft": "~26.3"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "npe.title": "No Prying Eyes",
+  "npe.config.category.main": "No Prying Eyes Config",
+  "npe.config.disable_telemetry": "Disable Telemetry",
+  "npe.config.disable_telemetry.tooltip": "Disable sending telemetry data to Mojang",
+  "npe.config.verbose": "Verbose",
+  "npe.config.verbose.tooltip": "Verbose logging, NPE is usually silent",
+  "npe.config.disable_chat_control": "Disable Chat Control",
+  "npe.config.disable_chat_control.tooltip": "Disable the profanity filter & UK chat control",
+  "npe.config.server_toasts": "Server Toasts",
+  "npe.config.on_demand_warning": "On Demand Warning",
+  "npe.config.on_demand_warning.tooltip": "Enable warning message that is sent when signing is enabled for a single session when signing mode is set to ON_DEMAND",
+  "npe.config.server_toasts.tooltip": "Enable toasts notifying whether the server modifies messages or not",
+  "npe.config.disable_global_bans": "Disable Global Bans",
+  "npe.config.disable_global_bans.tooltip": "Disable global game bans",
+  "npe.config.fake_ban": "Fake Ban",
+  "npe.config.fake_ban.tooltip": "Make the game think you're banned, because why not",
+  "npe.config.signing_mode": "Signing Mode",
+  "npe.config.signing_mode.tooltip": "Set the signing mode for messages & keypairs",
+  "npe.config.chat_indicator": "Chat Indicator",
+  "npe.config.chat_indicator.tooltip": "Change how modified or unsafe messages appear",
+  "npe.config.chat_indicator.hide_red": "Hide Red Warning",
+  "npe.config.chat_indicator.hide_yellow": "Hide Yellow Warning",
+
+  "npe.warning.server_signing": "This server requires all player messages to be signed (reportable to Mojang). If you want to chat, set the signing mode to \"SIGN\" in the No Prying Eyes settings. Otherwise, you can still use any commands that are not related to chat.",
+  "npe.warning.server_key": "This server requires secure profiles, which implies that all player messages to be signed (reportable to Mojang). To join this server, change the signing mode from \"NO_KEY\" to something else in the No Prying Eyes settings.",
+  "npe.modified_chat.toast": "Chat messages are not reportable to Mojang on this server.",
+  "npe.unmodified_chat.toast": "Chat messages can be reported to Mojang on this server.",
+  "npe.warning.on_demand": "This server requires all player messages to be reportable to Mojang. As your signing mode is set to ON_DEMAND (can be changed in the mod's configuration menu), signing has been enabled for this particular session and all messages you send on this server are reportable."
+}
+
