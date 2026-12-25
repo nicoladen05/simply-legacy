@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Install Simply Legacy
+Icon=applications-games
+Terminal=false
+Exec=konsole --hold -e bash -c "f=\\$(mktemp) && curl -fL https://github.com/nicoladen05/simply-legacy/releases/latest/download/simply-legacy-steamdeck.pyz -o \\$f && python3 \\$f; rm -f \\$f"
