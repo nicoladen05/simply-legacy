@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "simply_legacy_compat",
+  "version": "1.0.0+26.3",
+  "name": "Simply Legacy Compat",
+  "description": "Small fixes that let the mods in Simply Legacy work together on Minecraft 26.3.",
+  "license": "GPL-3.0-or-later",
+  "environment": "client",
+  "mixins": [
+    "simply_legacy_compat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.3"
+  }
+}

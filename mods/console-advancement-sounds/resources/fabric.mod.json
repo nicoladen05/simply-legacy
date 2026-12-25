@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "console_advancement_sounds",
+  "version": "1.0.19+26.3",
+  "name": "Console Advancement Sounds",
+  "description": "Dutch Windmills adds new and improved sounds based on and almost identical to the sounds found on consoles like Steam, Xbox 360, and PlayStation 5 Slim.",
+  "authors": [
+    "Jab125",
+    "NicSonic -_-"
+  ],
+  "contact": {
+    "homepage": "https://jab125.dev/",
+    "sources": "https://github.com/Nostalgica-Reverie/Console-Advancement-Sounds"
+  },
+  "license": "LGPL-2.1-only",
+  "icon": "assets/console_advancement_sounds/img.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "standard.mod.standard.DutchWindmills"
+    ],
+    "modmenu": [
+      "standard.mod.standard.ModMenuCompat"
+    ]
+  },
+  "mixins": [
+    "jimmy-smiths.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

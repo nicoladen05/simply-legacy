@@ -1,0 +1,52 @@
+{
+  "advancement-sound.xbox_360": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-x360"
+    ]
+  },
+  "advancement-sound-rare.xbox_360": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-x360"
+    ]
+  },
+  "advancement-sound.xbox_one": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-x1"
+    ]
+  },
+  "advancement-sound-rare.xbox_one": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-x1-rare"
+    ]
+  },
+  "advancement-sound.playstation_4": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-ps4"
+    ]
+  },
+  "advancement-sound-rare.playstation_4": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-ps4"
+    ]
+  },
+  "advancement-sound.playstation_5": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-ps5"
+    ]
+  },
+  "advancement-sound-rare.playstation_5": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-ps5-rare"
+    ]
+  },
+  "advancement-sound.steam": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-steam"
+    ]
+  },
+  "advancement-sound-rare.steam": {
+    "sounds": [
+      "console_advancement_sounds:advancement-sound-steam-rare"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "stfu",
+  "version": "2.9.1+26.3",
+  "name": "Stfu",
+  "description": "A mod that fixes some annoyances!",
+  "icon": "assets/stfu/icon.png",
+  "authors": [
+    "ItsFelix5"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/shuttfup",
+    "issues": "https://github.com/ItsFelix5/stfu/issues",
+    "sources": "https://github.com/ItsFelix5/stfu"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "accessWidener": "stfu.accesswidener",
+  "depends": {
+    "fabric-api": "*",
+    "yet_another_config_lib_v3": "*",
+    "minecraft": "~26.3"
+  },
+  "recommends": {
+    "modmenu": "*"
+  },
+  "entrypoints": {
+    "modmenu": [
+      "stfu.config.ModMenu"
+    ],
+    "main": [
+      "stfu.Main"
+    ]
+  },
+  "mixins": [
+    "stfu.mixins.json"
+  ]
+}

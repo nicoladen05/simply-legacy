@@ -1,0 +1,1 @@
+{"required":true,"package":"claritymod.creepereater.client.mixin","compatibilityLevel":"JAVA_25","client":["CreateWorldScreenWorldTabMixin","DisconnectedScreenMixin"],"injectors":{"defaultRequire":1},"overwrites":{"requireAnnotations":true}}
