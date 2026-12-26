@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "simplylegacy.crafting.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CommonNetworkMixin",
+    "Legacy4JClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

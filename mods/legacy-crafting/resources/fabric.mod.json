@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "simply_legacy_crafting",
+  "version": "1.0.0+26.3",
+  "name": "Simply Legacy Crafting",
+  "description": "Gives Legacy4J players the console crafting screen on servers that don't run Legacy4J. Players without Legacy4J are not affected.",
+  "license": "GPL-3.0-or-later",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["simplylegacy.crafting.LegacyCrafting"],
+    "client": ["simplylegacy.crafting.client.LegacyCraftingClient"]
+  },
+  "mixins": [
+    "simply_legacy_crafting.mixins.json",
+    {"config": "simply_legacy_crafting.client.mixins.json", "environment": "client"}
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "fabric-api": "*",
+    "minecraft": "~26.3"
+  }
+}

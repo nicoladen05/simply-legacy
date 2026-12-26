@@ -10,6 +10,8 @@ It starts from the pack's 26.3 "Fly" edition and brings back what only the 26.1.
   To turn it off completely, disable the animated character in the Legacy4J options.
 - **Play Game menu:** fixed a crash between Legacy4J and BisectHosting's menu mod that kept the menu from opening.
 - **Mods ported from 26.1.2** (source in `mods/`): L4J Addons, Stfu, Console Advancement Sounds, Clarity, No Prying Eyes, Legacy World Sizes.
+- **Console crafting on servers:** Simply Legacy Crafting (`mods/legacy-crafting`) gives you the full console crafting screen on servers that don't run Legacy4J.
+  Put its jar in the server's `mods` folder, next to Fabric API. Players without the pack can still join and keep the normal crafting table.
 - **Legacy Nether: Extended** converted to the 26.3 data pack format.
 - **Added back, 26.3 releases or compatible builds:** Bobby, Cubes Without Borders, Fabrishot, BisectHosting menu, Immersive Optimization, Particle Core.
 
@@ -65,6 +67,7 @@ The pack is by the Simply Legacy authors and is licensed under [GPL-3.0-or-later
 | [No Prying Eyes](https://github.com/Daxanius/NoPryingEyes) | Daxanius, TechPro424 | MIT |
 | [Legacy World Sizes](https://github.com/Wilyicaro/Legacy-World-Sizes) | Wilyicaro | MIT |
 | [Legacy Nether: Extended](https://modrinth.com/datapack/legacy-nether-extended) | Pigzone00 | CC-BY-SA-4.0 |
+| Simply Legacy Crafting | this fork | GPL-3.0-or-later |
 | Simply Legacy Compat | this fork | GPL-3.0-or-later |
 
 All of them were changed to run on Minecraft 26.3.
