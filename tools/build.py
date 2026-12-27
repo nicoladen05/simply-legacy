@@ -2,6 +2,7 @@
 """Builds the ported mods in mods/ and packs everything into a .mrpack.
 
 Usage: tools/build.py [--mods-only] [mod...]
+       tools/build.py --server-legacy4j
 
 Needs Python 3.9+ and a JDK 25 (JAVA_HOME or on the PATH). Downloads go to .cache/, results to build/.
 """
@@ -168,13 +169,29 @@ def build_mods(index, selected):
     return jars
 
 
+def build_server_legacy4j(index):
+    """Patches Legacy4J to start next to Carpet. Its license doesn't allow sharing the result."""
+    dependencies = index["dependencies"]
+    _, libraries = minecraft(dependencies["minecraft"], dependencies["fabric-loader"])
+    entry = next(f for f in index["files"] if f["path"].startswith("mods/Legacy4J-"))
+    original = download(entry["downloads"][0], CACHE / entry["path"], "sha512", entry["hashes"]["sha512"])
+    target = BUILD / "server" / original.name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    run(java("java"), "-cp", os.pathsep.join(map(str, libraries)), ROOT / "tools" / "PatchLegacy4J.java", original, target)
+    print(f"built {target.relative_to(ROOT)}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("mods", nargs="*", help="only build these mods (implies --mods-only)")
     parser.add_argument("--mods-only", action="store_true", help="don't create the .mrpack")
+    parser.add_argument("--server-legacy4j", action="store_true", help="only build Legacy4J for a server that runs Carpet")
     options = parser.parse_args()
 
     index = json.loads((PACK / "modrinth.index.json").read_text())
+    if options.server_legacy4j:
+        build_server_legacy4j(index)
+        return
     jars = build_mods(index, options.mods)
     if options.mods or options.mods_only:
         return

@@ -44,6 +44,18 @@ python3 tools/build.py stfu         # only the named mods: build/mods/*.jar
 
 Import the `.mrpack` in the Modrinth App, Prism Launcher or another launcher that supports it.
 
+## Legacy4J on a server with Carpet
+
+Legacy4J loads a Minecraft class too early, so a server that also runs [Carpet](https://github.com/gnembon/fabric-carpet) crashes at startup.
+This builds a patched copy in `build/server/`. Put it in the server's `mods` folder instead of the normal Legacy4J jar:
+
+```sh
+python3 tools/build.py --server-legacy4j
+```
+
+- Players without Legacy4J can't join a server that runs it, patched or not.
+- Don't share the patched jar: Legacy4J is "All Rights Reserved".
+
 ## Layout
 
 - `pack/`: the Modrinth pack index, configs and resource packs
