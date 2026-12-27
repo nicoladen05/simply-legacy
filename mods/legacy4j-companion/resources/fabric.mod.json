@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "legacy4j_companion",
+  "version": "1.0.0+26.3",
+  "name": "Legacy4J Companion",
+  "description": "Lets players without Legacy4J join a Legacy4J server and play by vanilla rules, while players with Legacy4J keep theirs.",
+  "license": "GPL-3.0-or-later",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "simplylegacy.companion.Companion"
+    ]
+  },
+  "accessWidener": "legacy4j_companion.accesswidener",
+  "mixins": [
+    "legacy4j_companion.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "legacy": "1.9.1"
+  }
+}
