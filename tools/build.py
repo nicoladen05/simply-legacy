@@ -125,6 +125,7 @@ def zip_tree(target, *trees):
 
 
 def build_mods(index, selected):
+    """Builds the mods and returns the jars that belong in the pack, so without the mods that are only for servers."""
     dependencies = index["dependencies"]
     game, libraries = minecraft(dependencies["minecraft"], dependencies["fabric-loader"])
     with ThreadPoolExecutor(8) as pool:
@@ -165,7 +166,8 @@ def build_mods(index, selected):
             old.unlink()
         zip_tree(jar, (classes, ""), (source / "resources", ""))
         print(f"built {jar.relative_to(ROOT)}")
-        jars.append(jar)
+        if info.get("environment") != "server":
+            jars.append(jar)
     return jars
 
 
