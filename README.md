@@ -53,8 +53,36 @@ This builds a patched copy in `build/server/`. Put it in the server's `mods` fol
 python3 tools/build.py --server-legacy4j
 ```
 
-- Players without Legacy4J can't join a server that runs it, patched or not.
+- Players without Legacy4J can only join if the server also has the [Legacy4J Companion](#players-without-legacy4j).
 - Don't share the patched jar: Legacy4J is "All Rights Reserved".
+
+## Players without Legacy4J
+
+The Legacy4J Companion is a server mod for Legacy4J 1.9.1. It is not part of the pack, and players don't install it.
+
+- Players without Legacy4J can join, with or without Fabric. They get vanilla rules and see Legacy4J's blocks, items and sounds as vanilla ones.
+- Players with Legacy4J keep the console rules for what they do themselves, such as combat, movement, crafting and cauldrons.
+- The shared world follows vanilla rules for everyone: mobs, minecarts, snow, loot, TNT, maps and water light. Light in existing chunks isn't recomputed.
+
+To install it:
+
+1. Stop the server and **make a full backup of the world**.
+2. Build the jar with `python3 tools/build.py legacy4j-companion`. The result is in `build/mods/`.
+3. Put it in the server's `mods` folder together with Fabric API, Factory API and Legacy4J. A server with Carpet needs the [patched Legacy4J](#legacy4j-on-a-server-with-carpet).
+4. Start the server and look for `hooks fit` in the log.
+
+Never start the world with Legacy4J but without the companion: Legacy4J then recomputes the light of every old chunk it loads.
+
+Limits:
+
+- It only works with Legacy4J 1.9.1. With another version, or if a part of Legacy4J has changed, the server stops at startup and logs why.
+- Players with Legacy4J have an advantage in fights, because their attacks have no cooldown.
+- A map follows the rules of the player who made it. Dyed cauldron water looks plain to players without Legacy4J.
+- Players with Legacy4J can see small glitches with snow, minecarts, bamboo shapes and chests on pistons, because their game expects Legacy4J's world rules.
+- In creative mode, a player without Legacy4J who moves a Legacy4J item in the inventory turns it into the vanilla item they see.
+- Cakes don't stack and grass blocks can't be composted, also for players with Legacy4J.
+- The companion sets Legacy4J's game rules for TNT, the map grid and armor stand arms at every start.
+- If you remove Legacy4J later, its blocks and items disappear from the world, and villagers offer the trades of their next level early.
 
 ## Layout
 
@@ -78,5 +106,6 @@ The pack is by the Simply Legacy authors and is licensed under [GPL-3.0-or-later
 | [Legacy World Sizes](https://github.com/Wilyicaro/Legacy-World-Sizes) | Wilyicaro | MIT |
 | [Legacy Nether: Extended](https://modrinth.com/datapack/legacy-nether-extended) | Pigzone00 | CC-BY-SA-4.0 |
 | Simply Legacy Compat | this fork | GPL-3.0-or-later |
+| Legacy4J Companion | this fork | GPL-3.0-or-later |
 
-All of them were changed to run on Minecraft 26.3.
+The ported mods were changed to run on Minecraft 26.3.
